@@ -1,0 +1,9 @@
+{
+ "payload": "ewogInR5cGUiOiAiY3Jlc2NlbnQtYmxvY2tpbmctcGFjayIsCiAic2NoZW1hVmVyc2lvbiI6IDEsCiAic2VxdWVuY2UiOiA0LAogInBhY2tJZCI6ICJrZ29vZGVtZmFoa2xqb2llZ2pnZ2poa2hrY2tmZmlwYSIsCiAibWluQXBwVmVyc2lvbiI6ICIwLjEuMCIsCiAicGFjayI6IG51bGwKfQo=",
+ "signatures": [
+  {
+   "keyId": "blocking-pack-1",
+   "signature": "XnqptVSBByrBaLsJ9Z/vfqR46TZ/pT2ZQXhMSGr+Pbo3Y6Nza9PuXAuEtdCMpo65xVwalm99PQnGu5jCQVEeDg=="
+  }
+ ]
+}
