@@ -1,0 +1,9 @@
+{
+ "payload": "ewogInR5cGUiOiAiY3Jlc2NlbnQtYmxvY2tpbmctcGFjayIsCiAic2NoZW1hVmVyc2lvbiI6IDEsCiAic2VxdWVuY2UiOiA3LAogInBhY2tJZCI6ICJrZ29vZGVtZmFoa2xqb2llZ2pnZ2poa2hrY2tmZmlwYSIsCiAibWluQXBwVmVyc2lvbiI6ICIwLjEuMCIsCiAicGFjayI6IHsKICAidmVyc2lvbiI6ICIyMDI2LjEyMjguODE0IiwKICAidXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9DcmVzY2VudC1Ccm93c2VyL2NyZXNjZW50LWJsb2NraW5nLXBhY2svcmVsZWFzZXMvZG93bmxvYWQvdjIwMjYuMTIyOC44MTQvY3Jlc2NlbnQtYmxvY2tpbmctcGFjay0yMDI2LjEyMjguODE0LmNyeCIsCiAgInNpemUiOiA5MzY3NTc1LAogICJzaGEyNTYiOiAiMmJkOWJiMzgzMmVmZmMwMWJlODZlYmNjODUxMzIzMGI2MTQ2YTYyY2M2YjUyZWUwOGYyOGUxYTNiMWY5Nzg5YSIKIH0KfQo=",
+ "signatures": [
+  {
+   "keyId": "blocking-pack-1",
+   "signature": "w2EZ1nGmuxOCG+FLkc+mH/7Kp3AmN/xAKM6UXSK11Aw3Waa8zSIz5SRREqbZxqKHL+iyUgYqZjnc2bA5QQLlDg=="
+  }
+ ]
+}
